@@ -4,7 +4,7 @@
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="40"/>
 </h1>
 
-<h3 align="center">Python Full-Stack Developer · Odoo Specialist (v14/v17) · AI Integrator</h3>
+<h3 align="center">Full-Stack Developer · Odoo Specialist (v14/v17) · AI & Automation (n8n · LLM · Docker)</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
@@ -17,6 +17,8 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Location-La%20Habana%2C%20Cuba-blue" alt="Location"/>
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen" alt="Hireable"/>
+![n8n](https://img.shields.io/badge/n8n-workflows-EA4B71?style=flat&logo=n8n&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-backend-E0234E?style=flat&logo=nestjs&logoColor=white)
 </p>
 
 ---
@@ -72,6 +74,7 @@ Tools:        XML-RPC · REST APIs · XLSX Report Engine · Digital Signatures
 ### 📫 Get in Touch
 
 - 💼 **Open to opportunities** — Remote or on-site
+- 📧 **acfrank97@gmail.com**
 - 📧 Reach me through GitHub Issues or Discussions on any of my repos
 
 ---
