@@ -43,6 +43,7 @@ engineering: production stability, real test coverage, and knowing exactly what\
 |---------|-------------|------|
 | 🔶 **certprodoo** *(public)* | Production Odoo ecosystem for professional registries — my AI chat, digital signature & multi-company modules over a 24-module stack | Odoo 14, Python, JS |
 | [ai-assistant-kit](https://github.com/faguilarc/ai-assistant-kit) | AI assistant ecosystem on a VPS — n8n, Docker, LLM fallback chain, RAG (built with AI support) | n8n · Python · Docker |
+| [angular-inventory-commerce](https://github.com/faguilarc/angular-inventory-commerce) | Angular 20 + Material admin demo — multi-warehouse inventory, sales cart and orders (live demo on Pages) | Angular · TypeScript · Signals |
 | 🔶 **odoo-portal-suite** | Odoo 17 Community portal toolkit for customer/vendor portals, with real HttpCase test coverage | Odoo 17, Python, XML |
 | 🔷 [**invoice_xport**](https://github.com/faguilarc/invoice_xport) | Flexible invoice data export with customizable wizards | Odoo 17, Python, XML |
 | 🔵 [**djangoRestProject**](https://github.com/faguilarc/djangoRestProject) | REST API with Django REST Framework — book review platform | Django, DRF, Python |
