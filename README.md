@@ -1,6 +1,6 @@
 <h1 align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="40"/> 
-  Hey, I\'m Frank Aguilar Caraballo
+  Hey, I'm Frank Aguilar Caraballo
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="40"/>
 </h1>
 
@@ -17,17 +17,17 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Location-La%20Habana%2C%20Cuba-blue" alt="Location"/>
   <img src="https://img.shields.io/badge/Status-Open%20to%20Work-brightgreen" alt="Hireable"/>
-![n8n](https://img.shields.io/badge/n8n-workflows-EA4B71?style=flat&logo=n8n&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-backend-E0234E?style=flat&logo=nestjs&logoColor=white)
+<img src="https://img.shields.io/badge/n8n-workflows-EA4B71?style=flat&logo=n8n&logoColor=white" alt="n8n"/>
+<img src="https://img.shields.io/badge/NestJS-backend-E0234E?style=flat&logo=nestjs&logoColor=white" alt="NestJS"/>
 </p>
 
 ---
 
 ### 👨‍💻 About Me
 
-I\'m a **Python Full-Stack Developer** specialized in **Odoo ERP** (v14 / v17). I build custom modules,
+I'm a **Python Full-Stack Developer** specialized in **Odoo ERP** (v14 / v17). I build custom modules,
 portal workflows that cut license costs, REST integrations and AI-powered features. I care about honest
-engineering: production stability, real test coverage, and knowing exactly what\'s mine and what\'s community.
+engineering: production stability, real test coverage, and knowing exactly what's mine and what's community.
 
 - 🔧 **10+ custom Odoo modules** built for production (AI chat with LLM providers, digital signature workflows, multi-company registries, advanced export wizards)
 - 🔗 **Full Odoo ecosystems** integrated & maintained: OCA components, DMS, themes — 20+ modules in production stacks
@@ -41,10 +41,10 @@ engineering: production stability, real test coverage, and knowing exactly what\
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| 🔶 **certprodoo** *(public)* | Production Odoo ecosystem for professional registries — my AI chat, digital signature & multi-company modules over a 24-module stack | Odoo 14, Python, JS |
+| 🔶 [**certprodoo**](https://github.com/faguilarc/certprodoo) *(public)* | Production Odoo ecosystem for professional registries — my AI chat, digital signature & multi-company modules over a 24-module stack | Odoo 14, Python, JS |
 | [ai-assistant-kit](https://github.com/faguilarc/ai-assistant-kit) | AI assistant ecosystem on a VPS — n8n, Docker, LLM fallback chain, RAG (built with AI support) | n8n · Python · Docker |
 | [angular-inventory-commerce](https://github.com/faguilarc/angular-inventory-commerce) | Angular 20 + Material admin demo — POS cash register, multi-warehouse inventory, sales, orders and role-based access (PWA demo on Pages) | Angular · TypeScript · Signals |
-| 🔶 **odoo-portal-suite** | Odoo 17 Community portal toolkit for customer/vendor portals, with real HttpCase test coverage | Odoo 17, Python, XML |
+| 🔶 [**odoo-portal-suite**](https://github.com/faguilarc/odoo-portal-suite) | Odoo 17 Community portal toolkit for customer/vendor portals, with real HttpCase test coverage | Odoo 17, Python, XML |
 | 🔷 [**invoice_xport**](https://github.com/faguilarc/invoice_xport) | Flexible invoice data export with customizable wizards | Odoo 17, Python, XML |
 | 🔵 [**djangoRestProject**](https://github.com/faguilarc/djangoRestProject) | REST API with Django REST Framework — book review platform | Django, DRF, Python |
 | 🟡 [**cuban_address_parser**](https://github.com/faguilarc/cuban_address_parser) | Deep learning (RNN) parser & normalizer for Cuban postal addresses — my thesis | Python, RNN, NLP |
